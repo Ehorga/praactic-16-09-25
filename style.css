@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: azure;
+    font-family: sans-serif;
+}
+h1{
+    text-align: center;
+}
+.songs, .playlist{
+    background-color: white;
+    width: 95%;
+    max-width: 700px;
+    margin: auto;
+    border-radius: 15px;
+    padding: 15px;
+}
+.songs>button{
+    border: none;
+    background-color: aqua;
+    border-radius: 15px;
+    padding: 10px;
+}
+.songs>button:hover{
+background-color: rgb(0, 161, 161);
+color: white;
+}
+ul{
+   padding-left: 0; 
+}
+.list-song{
+    background-color: rgb(199, 139, 255);
+    list-style: none;
+    margin-bottom: 7px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.list-song:hover{
+    background-color: blueviolet;
+}
+.message{
+    color:green;
+}
